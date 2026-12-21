@@ -1,6 +1,6 @@
 cask "solidtimebar" do
-  version "1.0.1"
-  sha256 "113bc51d2dc00e63f31e44be36fb32ceb0bc9dea62cb308ae8acef3f4528e692"
+  version "1.0.2"
+  sha256 "b77bdb75039d63dd0db98537b3a104d7b63d9006f5d74f921eed8754b6c899bb"
 
   url "https://github.com/CodingOnBush/SolidtimeBar/releases/download/v#{version}/SolidtimeBar.zip"
   name "SolidtimeBar"
